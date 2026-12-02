@@ -10,23 +10,23 @@ class Fizza < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sthbryan/fizza/releases/download/v1.0.0/fizza_1.0.0_darwin_arm64.tar.gz"
-      sha256 "40f048fb4bc780ccc9344aecd1c7f07ce10ce3b8565369451ab8b7f851035dde"
+      url "https://github.com/sthbryan/fizza/releases/download/v1.1.0/fizza_1.1.0_darwin_arm64.tar.gz"
+      sha256 "617c93ff59c70feb6b35e1de47e75389980d1509eee32dcb2420d2949bff47bb"
     end
     on_intel do
-      url "https://github.com/sthbryan/fizza/releases/download/v1.0.0/fizza_1.0.0_darwin_amd64.tar.gz"
-      sha256 "a5b6381d2b56a8f6a2305d6b3e3ba5c861bbacddc0481f45d1b9fd73f3a37ab4"
+      url "https://github.com/sthbryan/fizza/releases/download/v1.1.0/fizza_1.1.0_darwin_amd64.tar.gz"
+      sha256 "944bc96cca100c3dd73c75eabedf16b99973285cb85a8aef2957c4dd97e92bb7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sthbryan/fizza/releases/download/v1.0.0/fizza_1.0.0_linux_arm64.tar.gz"
-      sha256 "6f5ec76a4615e3e419fa3751f831b66c85d7a600a47352f1965ec45a1016e4ba"
+      url "https://github.com/sthbryan/fizza/releases/download/v1.1.0/fizza_1.1.0_linux_arm64.tar.gz"
+      sha256 "b2d88d26b5af9d9d3c6b852e2e3210d9a8e8993bd4ee2e04b8b4027d4072d57c"
     end
     on_intel do
-      url "https://github.com/sthbryan/fizza/releases/download/v1.0.0/fizza_1.0.0_linux_amd64.tar.gz"
-      sha256 "f12b23ef9a1d155ff6b0c329e95ec30f2d747b803af82012e8a3f3203f0d69ba"
+      url "https://github.com/sthbryan/fizza/releases/download/v1.1.0/fizza_1.1.0_linux_amd64.tar.gz"
+      sha256 "1a835cc1b0fa1d4c85d4122ec461a15ce91a3d3ff3ddd5e2194e90274e145d88"
     end
   end
 
