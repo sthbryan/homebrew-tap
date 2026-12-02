@@ -95,7 +95,7 @@ cask should follow the same declarative form.
 
 ## Gatekeeper on macOS
 
-None of the packages are notarized. The tap ad-hoc codesigns and strips quarantine xattrs on install. If macOS still blocks them:
+Except for `smithy` (whose Java runtime is signed upstream), none of the packages are notarized. The tap ad-hoc codesigns and strips quarantine xattrs on install. If macOS still blocks them:
 
 ```bash
 # Apex
@@ -126,6 +126,10 @@ xattr -cr /Applications/Pulso.app
 codesign --force --sign - "$(brew --prefix)/opt/ftm-cli/bin/ftm"
 xattr -cr "$(brew --prefix)/opt/ftm-cli/bin/ftm"
 
+# yir CLI (Homebrew)
+codesign --force --sign - "$(brew --prefix)/opt/yir/bin/yir"
+xattr -cr "$(brew --prefix)/opt/yir/bin/yir"
+
 # or reinstall any of the casks without quarantine
 HOMEBREW_CASK_OPTS="--no-quarantine" brew reinstall --cask sthbryan/tap/<name>
 ```
@@ -154,3 +158,32 @@ Each release publishes platform tarballs. Update `Formula/vistan.rb`:
 3. Replace the version in every `url` and every `sha256`; the formula carries no
    `version` line, the URL is what Homebrew scans.
 4. Commit and push this tap.
+
+### Smithy (formula)
+
+Each release publishes four platform zips with a `.sha256` sidecar per asset.
+Update `Formula/smithy.rb`:
+
+1. Publish `smithy-cli-{darwin-x86_64,darwin-aarch64,linux-x86_64,linux-aarch64}.zip`.
+2. Copy the hashes from the `<asset>.sha256` files on the release page (or
+   `shasum -a 256`).
+3. Replace the version in every `url` and every `sha256`; the formula carries no
+   `version` line, the URL is what Homebrew scans.
+4. Commit and push this tap.
+
+The archive carries a signed, self-contained Java runtime. `preserve_rpath`
+keeps Homebrew from rewriting its dylib ids, `libexec` keeps `java` and `keytool`
+off your `PATH`, and `post_install_steps` runs `smithy warmup` to create
+`lib/smithy.aot`. Do not ad-hoc codesign its binaries.
+
+### yir (formula)
+
+Each release publishes raw binaries plus `checksums.txt`. Update `Formula/yir.rb`:
+
+1. Publish `yir-{darwin-amd64,darwin-arm64,linux-amd64,linux-arm64}`.
+2. Copy the hashes from `checksums.txt` on the release page (or `shasum -a 256`).
+3. Replace the version in every `url` and every `sha256`; the formula carries no
+   `version` line, the URL is what Homebrew scans.
+4. Commit and push this tap.
+
+The `bin.install "..." => "yir"` rename keeps the installed name stable.
