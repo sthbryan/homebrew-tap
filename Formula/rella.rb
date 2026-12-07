@@ -10,23 +10,23 @@ class Rella < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Zovaris/rella/releases/download/v0.1.0/rella-macos-arm64"
-      sha256 "fabb158e2433358b72d514c10f686ae52ed6ad9dcf82b3bf46fdf4c54c346b9a"
+      url "https://github.com/Zovaris/rella/releases/download/v0.2.0/rella-macos-arm64"
+      sha256 "19d721f49cd247000f4cfb03cb7b1c2dc4a374aa4e1d69d1699e4a4c09b79a09"
     end
     on_intel do
-      url "https://github.com/Zovaris/rella/releases/download/v0.1.0/rella-macos-x64"
-      sha256 "8c616b1018d7799d928ecd9c09a04cd0afefaf1eb4b896b31c9cb8d2191c924a"
+      url "https://github.com/Zovaris/rella/releases/download/v0.2.0/rella-macos-x64"
+      sha256 "8d0478114588b7e22428b2016a39942ce00427d890f29c4d22889783b90bacbf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Zovaris/rella/releases/download/v0.1.0/rella-linux-arm64"
-      sha256 "00ba96ca6a78cc240deb96e9f7e14c59a448f67e09b99e70ac45b6d95c90bcfa"
+      url "https://github.com/Zovaris/rella/releases/download/v0.2.0/rella-linux-arm64"
+      sha256 "9cdffe5a0086632b153e046fcb85bffdb857ed4ed968af0d5078c3bf84d9437d"
     end
     on_intel do
-      url "https://github.com/Zovaris/rella/releases/download/v0.1.0/rella-linux-x64"
-      sha256 "9bfd7d156a1da9437dfd1586312463570e0a99d793764c496258d864cef201ff"
+      url "https://github.com/Zovaris/rella/releases/download/v0.2.0/rella-linux-x64"
+      sha256 "a6341c48991fd180f32be6f4b4ab313a990d8268e99f75c688b1e5510c1187ac"
     end
   end
 
