@@ -69,6 +69,17 @@ Each release publishes raw platform binaries (no tarball wrapper). Update `Formu
 
 The `bin.install "..." => "ftm"` rename keeps the installed binary name stable regardless of platform.
 
+### rella (formula)
+
+Each release publishes raw platform binaries (no tarball wrapper). Update `Formula/rella.rb`:
+
+1. Publish `rella-{macos,linux}-{arm64,x64}`.
+2. Copy hashes from `SHA256SUMS` or run `shasum -a 256` on each one.
+3. Bump the version in every URL and every platform `sha256` in `Formula/rella.rb`.
+4. Commit and push this tap.
+
+The `bin.install "..." => "rella"` rename keeps the installed binary name stable regardless of platform. `rella update` intentionally defers to `brew upgrade` for tap installs.
+
 ### ftm (cask)
 
 The macOS desktop pipeline zips the Wails `.app` as `ftm-desktop-macos.app.zip`. Update `Casks/ftm.rb`:

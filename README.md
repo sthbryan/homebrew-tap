@@ -3,7 +3,7 @@
 [![CI](https://github.com/sthbryan/homebrew-tap/actions/workflows/tests.yml/badge.svg)](https://github.com/sthbryan/homebrew-tap/actions/workflows/tests.yml)
 [![license: BSD-2-Clause](https://img.shields.io/badge/license-BSD--2--Clause-blue)](LICENSE)
 [![last commit](https://img.shields.io/github/last-commit/sthbryan/homebrew-tap)](https://github.com/sthbryan/homebrew-tap/commits/main)
-[![packages](https://img.shields.io/badge/packages-11-blue)](#packages)
+[![packages](https://img.shields.io/badge/packages-12-blue)](#packages)
 [![platforms](https://img.shields.io/badge/platforms-macOS%20arm64%20%7C%20Linux%20arm64%2Famd64-lightgrey)](#packages)
 [![Homebrew tap](https://img.shields.io/badge/Homebrew-tap-FBB040)](https://brew.sh)
 
@@ -37,11 +37,12 @@ brew install sthbryan/tap/fizza          # a CLI
 | [`pulso`](https://github.com/Zovaris/Pulso) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/pulso` |
 | [`fizza`](https://github.com/sthbryan/fizza) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 1.1.0 | `brew install sthbryan/tap/fizza` |
 | [`ftm-cli`](https://github.com/sthbryan/ftm) | Formula (CLI + local web) | macOS, Linux (arm64 + amd64) | 1.0.0 | `brew install sthbryan/tap/ftm-cli` |
+| [`rella`](https://github.com/Zovaris/rella) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.1.0 | `brew install sthbryan/tap/rella` |
 | [`smithy`](https://github.com/smithy-lang/smithy) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 1.75.1 | `brew install sthbryan/tap/smithy` |
 | [`vistan`](https://github.com/Zovaris/Vistan) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.1.2 | `brew install sthbryan/tap/vistan` |
 | [`yir`](https://github.com/sthbryan/year-in-review) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.7.1 | `brew install sthbryan/tap/yir` |
 
-Four details worth knowing:
+Five details worth knowing:
 
 - `ftm-cli` installs a binary named `ftm`, so the CLI and the desktop cask never
   collide on your `PATH`.
@@ -49,6 +50,8 @@ Four details worth knowing:
   `brew upgrade --greedy --cask apex`.
 - `smithy` bundles its own Java runtime, so no JDK is needed; the install step
   also generates its AOT cache.
+- `rella` schedules cleanup with `rella install`; upgrade it with `brew upgrade`,
+  since `rella update` leaves Homebrew's file list alone on purpose.
 - `yir` reads your GitHub session through `gh` (`gh auth login`) and serves the
   report at `http://127.0.0.1:8765/`.
 
