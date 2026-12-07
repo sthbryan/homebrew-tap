@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-usage() {
+usage()
+{
   cat <<EOF
 Usage: $(basename "$0") --from <old-bundle-id> --to <new-bundle-id>
 
@@ -20,29 +21,30 @@ EOF
 }
 
 from="" to="" dry_run="false"
-while [[ $# -gt 0 ]]; do
+while [[ $# -gt 0 ]]
+do
   case "$1" in
-  --from)
-    from="$2"
-    shift 2
-    ;;
-  --to)
-    to="$2"
-    shift 2
-    ;;
-  --dry-run)
-    dry_run="true"
-    shift
-    ;;
-  -h | --help)
-    usage
-    exit 0
-    ;;
-  *)
-    echo "Unknown arg: $1" >&2
-    usage >&2
-    exit 1
-    ;;
+    --from)
+      from="$2"
+      shift 2
+      ;;
+    --to)
+      to="$2"
+      shift 2
+      ;;
+    --dry-run)
+      dry_run="true"
+      shift
+      ;;
+    -h | --help)
+      usage
+      exit 0
+      ;;
+    *)
+      echo "Unknown arg: $1" >&2
+      usage >&2
+      exit 1
+      ;;
   esac
 done
 
@@ -56,17 +58,21 @@ done
   exit 1
 }
 
-if [[ "${dry_run}" == "true" ]]; then
+if [[ "${dry_run}" == "true" ]]
+then
   echo "[dry-run] Would migrate ${from} -> ${to}"
 else
   echo "Migrating ${from} -> ${to}"
 fi
 
-migrate() {
+migrate()
+{
   local src="$1" dst="$2" label="$3"
-  if [[ ! -e "${src}" ]]; then
+  if [[ ! -e "${src}" ]]
+  then
     echo "  [skip] ${label}: source not found (${src})"
-  elif [[ -e "${dst}" ]]; then
+  elif [[ -e "${dst}" ]]
+  then
     echo "  [skip] ${label}: destination already exists (${dst})"
   else
     echo "  [move] ${label}"
