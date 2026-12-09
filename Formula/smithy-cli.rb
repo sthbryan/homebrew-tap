@@ -30,6 +30,11 @@ class SmithyCli < Formula
     end
   end
 
+  # The bundled macOS rg links Homebrew's libpcre2-8.
+  on_macos do
+    depends_on "pcre2"
+  end
+
   # Both install bin/smithy: the AWS Smithy CLI in this tap is a different tool.
   conflicts_with "smithy", because: "both install a `smithy` binary"
 
