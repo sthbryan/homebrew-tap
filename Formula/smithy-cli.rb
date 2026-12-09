@@ -33,7 +33,6 @@ class SmithyCli < Formula
   end
 
   # Both install bin/smithy: the AWS Smithy CLI in this tap is a different tool.
-  conflicts_with "smithy", because: "both install a `smithy` binary"
 
   def install
     # smithy finds smithy-md and its bundled rg next to its resolved path, so they stay private

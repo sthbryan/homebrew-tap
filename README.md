@@ -40,7 +40,6 @@ brew install sthbryan/tap/fizza          # a CLI
 | [`ftm-cli`](https://github.com/sthbryan/ftm) | Formula (CLI + local web) | macOS, Linux (arm64 + amd64) | 1.0.0 | `brew install sthbryan/tap/ftm-cli` |
 | [`rella`](https://github.com/Zovaris/rella) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.5.0 | `brew install sthbryan/tap/rella` |
 | [`smithy-cli`](https://github.com/Zovaris/smithy) | Formula (CLI, `smithy` and `smt`) | macOS, Linux (arm64 + amd64) | 0.30.2 | `brew install sthbryan/tap/smithy-cli` |
-| [`smithy`](https://github.com/smithy-lang/smithy) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 1.75.1 | `brew install sthbryan/tap/smithy` |
 | [`vistan`](https://github.com/Zovaris/Vistan) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.1.2 | `brew install sthbryan/tap/vistan` |
 | [`yir`](https://github.com/sthbryan/year-in-review) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.7.1 | `brew install sthbryan/tap/yir` |
 
@@ -50,8 +49,6 @@ Five details worth knowing:
   collide on your `PATH`.
 - `apex` updates itself from GitHub Releases. `brew upgrade` only touches it with
   `brew upgrade --greedy --cask apex`.
-- `smithy` bundles its own Java runtime, so no JDK is needed; the install step
-  also generates its AOT cache.
 - `rella` schedules cleanup with `rella install`; upgrade it with `brew upgrade`,
   since `rella update` leaves Homebrew's file list alone on purpose.
 - `yir` reads your GitHub session through `gh` (`gh auth login`) and serves the
@@ -82,7 +79,7 @@ brew uninstall --cask --zap curie
 
 None of the apps are notarized. Every cask ad-hoc codesigns the bundle and
 strips the quarantine attribute during install, and the CLI formulae do the same
-for their binaries (`smithy` is the exception: its runtime is signed upstream).
+for their binaries.
 If macOS still refuses to open something, re-sign it by hand:
 
 ```bash
@@ -132,6 +129,5 @@ app's state when its bundle id changes.
 | [Foundry Tunnel Manager](https://github.com/sthbryan/ftm) | ![ftm](https://img.shields.io/github/v/release/sthbryan/ftm?label=%20&color=blue) |
 | [GiGi](https://github.com/Zovaris/GiGi) | ![GiGi](https://img.shields.io/github/v/release/Zovaris/GiGi?label=%20&color=blue) |
 | [Pulso](https://github.com/Zovaris/Pulso) | ![Pulso](https://img.shields.io/github/v/release/Zovaris/Pulso?label=%20&color=blue) |
-| [Smithy](https://github.com/smithy-lang/smithy) | ![Smithy](https://img.shields.io/github/v/release/smithy-lang/smithy?label=%20&color=blue) |
 | [Vistan](https://github.com/Zovaris/Vistan) | ![Vistan](https://img.shields.io/github/v/release/Zovaris/Vistan?label=%20&color=blue) |
 | [year-in-review](https://github.com/sthbryan/year-in-review) | ![year-in-review](https://img.shields.io/github/v/release/sthbryan/year-in-review?label=%20&color=blue) |

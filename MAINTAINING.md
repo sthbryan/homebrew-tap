@@ -107,7 +107,7 @@ cask should follow the same declarative form.
 
 ## Gatekeeper on macOS
 
-Except for `smithy` (whose Java runtime is signed upstream), none of the packages are notarized. The tap ad-hoc codesigns and strips quarantine xattrs on install. If macOS still blocks them:
+None of the packages are notarized. The tap ad-hoc codesigns and strips quarantine xattrs on install. If macOS still blocks them:
 
 ```bash
 # Apex
@@ -171,23 +171,6 @@ Each release publishes platform tarballs. Update `Formula/vistan.rb`:
    `version` line, the URL is what Homebrew scans.
 4. Commit and push this tap.
 
-### Smithy (formula)
-
-Each release publishes four platform zips with a `.sha256` sidecar per asset.
-Update `Formula/smithy.rb`:
-
-1. Publish `smithy-cli-{darwin-x86_64,darwin-aarch64,linux-x86_64,linux-aarch64}.zip`.
-2. Copy the hashes from the `<asset>.sha256` files on the release page (or
-   `shasum -a 256`).
-3. Replace the version in every `url` and every `sha256`; the formula carries no
-   `version` line, the URL is what Homebrew scans.
-4. Commit and push this tap.
-
-The archive carries a signed, self-contained Java runtime. `preserve_rpath`
-keeps Homebrew from rewriting its dylib ids, `libexec` keeps `java` and `keytool`
-off your `PATH`, and `post_install_steps` runs `smithy warmup` to create
-`lib/smithy.aot`. Do not ad-hoc codesign its binaries.
-
 ### yir (formula)
 
 Each release publishes raw binaries plus `checksums.txt`. Update `Formula/yir.rb`:
@@ -210,6 +193,3 @@ and the desktop bundles with `desktop-checksums.txt`.
 2. Copy the `smithy-desktop-darwin-aarch64.dmg` hash from `desktop-checksums.txt` (releases before
    v0.31: `shasum -a 256` the dmg) into `Casks/smithy-desktop.rb` and bump `version`.
 3. Commit and push this tap.
-
-`smithy-cli` and the AWS `smithy` formula both install `bin/smithy`, so each declares
-`conflicts_with` the other.
