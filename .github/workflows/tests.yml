@@ -53,7 +53,10 @@ jobs:
 
       - run: brew test-bot --only-setup
 
+      # Syntax (style, readall, audit) is the same on every runner; Intel has no shellcheck bottle and
+      # would build it from source (~13 min), so it only installs and tests the Intel binaries.
       - run: brew test-bot --only-tap-syntax
+        if: matrix.os != 'macos-15-intel'
 
       - run: brew test-bot --only-formulae
         if: github.event_name == 'pull_request'

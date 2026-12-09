@@ -9,9 +9,10 @@ This repo only holds package definitions. Binaries are published to the GitHub R
 --arch=all` and `brew audit` over the whole tap, on Linux and macOS. A push that only
 changes documentation does not start a run.
 
-The Intel macOS runner only wakes up for pull requests. It has no `shellcheck` bottle, so
-the syntax phase would compile shellcheck from source there: thirteen minutes instead of
-the forty-five seconds the arm64 runner needs.
+The Intel macOS runner only wakes up for pull requests, and only installs and tests the
+formulae's Intel binaries: it has no `shellcheck` bottle, so the syntax phase (already run on Linux
+and arm64) would compile shellcheck from source there, thirteen minutes instead of forty-five
+seconds.
 
 CI lints the definitions; it never downloads a release asset. A bump with the right
 `version` and a stale `sha256` passes green, so check the hash yourself before committing:
@@ -198,3 +199,17 @@ Each release publishes raw binaries plus `checksums.txt`. Update `Formula/yir.rb
 4. Commit and push this tap.
 
 The `bin.install "..." => "yir"` rename keeps the installed name stable.
+
+### smithy (formula `smithy-cli`, cask `smithy-desktop`)
+
+Each smithy release publishes `smithy-{darwin,linux}-{arm64,amd64}.tar.gz` with `checksums.txt`,
+and the desktop bundles with `desktop-checksums.txt`.
+
+1. Copy the four archive hashes from `checksums.txt` into `Formula/smithy-cli.rb` and bump the
+   version in every URL.
+2. Copy the `smithy-desktop-darwin-aarch64.dmg` hash from `desktop-checksums.txt` (releases before
+   v0.31: `shasum -a 256` the dmg) into `Casks/smithy-desktop.rb` and bump `version`.
+3. Commit and push this tap.
+
+`smithy-cli` and the AWS `smithy` formula both install `bin/smithy`, so each declares
+`conflicts_with` the other.
