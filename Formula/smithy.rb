@@ -30,6 +30,9 @@ class Smithy < Formula
     end
   end
 
+  # Zovaris smithy (smithy-cli) also installs bin/smithy.
+  conflicts_with "smithy-cli", because: "both install a `smithy` binary"
+
   # The archive ships a self-contained Java runtime whose dylibs carry @rpath
   # ids and ad-hoc signatures. Let Homebrew keep them instead of rewriting the
   # ids to absolute Cellar paths, which would invalidate the signatures.
