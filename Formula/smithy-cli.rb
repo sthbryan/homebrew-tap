@@ -17,6 +17,8 @@ class SmithyCli < Formula
       url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-darwin-amd64.tar.gz"
       sha256 "dee058209f038d18e104c625d99c25657b7c0f931ba5ac0f33fc335005e33850"
     end
+    # The bundled rg links Homebrew's libpcre2-8.
+    depends_on "pcre2"
   end
 
   on_linux do
@@ -28,11 +30,6 @@ class SmithyCli < Formula
       url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-linux-amd64.tar.gz"
       sha256 "f5467cbe09a523114c63fb1fd17838b8e1d57582beadd8c5ed0c9733b3d47fd1"
     end
-  end
-
-  # The bundled macOS rg links Homebrew's libpcre2-8.
-  on_macos do
-    depends_on "pcre2"
   end
 
   # Both install bin/smithy: the AWS Smithy CLI in this tap is a different tool.
