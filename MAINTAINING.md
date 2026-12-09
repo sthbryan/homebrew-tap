@@ -9,9 +9,10 @@ This repo only holds package definitions. Binaries are published to the GitHub R
 --arch=all` and `brew audit` over the whole tap, on Linux and macOS. A push that only
 changes documentation does not start a run.
 
-The Intel macOS runner only wakes up for pull requests. It has no `shellcheck` bottle, so
-the syntax phase would compile shellcheck from source there: thirteen minutes instead of
-the forty-five seconds the arm64 runner needs.
+The Intel macOS runner only wakes up for pull requests, and only installs and tests the
+formulae's Intel binaries: it has no `shellcheck` bottle, so the syntax phase (already run on Linux
+and arm64) would compile shellcheck from source there, thirteen minutes instead of forty-five
+seconds.
 
 CI lints the definitions; it never downloads a release asset. A bump with the right
 `version` and a stale `sha256` passes green, so check the hash yourself before committing:
