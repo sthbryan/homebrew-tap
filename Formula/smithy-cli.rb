@@ -17,7 +17,7 @@ class SmithyCli < Formula
       url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-darwin-amd64.tar.gz"
       sha256 "dee058209f038d18e104c625d99c25657b7c0f931ba5ac0f33fc335005e33850"
     end
-    # The bundled rg links Homebrew's libpcre2-8.
+    # The bundled rg of v0.30.2 links Homebrew's libpcre2-8; drop this once a release ships ripgrep 16.
     depends_on "pcre2"
   end
 
