@@ -34,6 +34,7 @@ brew install sthbryan/tap/fizza          # a CLI
 | [`curie`](https://github.com/sthbryan/curie) | Cask (desktop app) | macOS arm64 | 0.8.0 | `brew install --cask sthbryan/tap/curie` |
 | [`ftm`](https://github.com/sthbryan/ftm) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/ftm` |
 | [`gigi`](https://github.com/Zovaris/GiGi) | Cask (desktop app + CLI) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/gigi` |
+| [`lena`](https://github.com/Zovaris/lena) | Cask (desktop app) | macOS (universal) | 0.1.0 | `brew install --cask sthbryan/tap/lena` |
 | [`pulso`](https://github.com/Zovaris/Pulso) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/pulso` |
 | [`smithy-desktop`](https://github.com/Zovaris/smithy) | Cask (desktop app) | macOS arm64 | 0.30.2 | `brew install --cask sthbryan/tap/smithy-desktop` |
 | [`fizza`](https://github.com/sthbryan/fizza) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 1.1.0 | `brew install sthbryan/tap/fizza` |

@@ -90,6 +90,16 @@ The macOS desktop pipeline zips the Wails `.app` as `ftm-desktop-macos.app.zip`.
 3. Bump `version` and `sha256` in `Casks/ftm.rb`.
 4. Commit and push this tap.
 
+### Lena (cask)
+
+The Lena release workflow builds a universal zip on each `v*` tag and prints the cask in its run
+summary. Update `Casks/lena.rb`:
+
+1. `shasum -a 256 Lena-<version>-macos-universal.zip` (also in the release's `checksums.txt`).
+2. Bump `version` and `sha256` in `Casks/lena.rb`.
+3. Commit and push this tap.
+
+
 ### Pulso (cask)
 
 Each release publishes an arm64 DMG. Update `Casks/pulso.rb`:
