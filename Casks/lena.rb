@@ -1,6 +1,6 @@
 cask "lena" do
-  version "0.2.0"
-  sha256 "36cc49ae32be6390361fdd010a7f8e027978af4de1e62a8a12e26541cbd20ac7"
+  version "0.3.0"
+  sha256 "d57ac121d743cdbd2c545c276b7354ca099a20bf1b6e610bcf8068241ffe369b"
 
   url "https://github.com/Zovaris/lena/releases/download/v#{version}/Lena-#{version}-macos-universal.zip"
   name "Lena"
