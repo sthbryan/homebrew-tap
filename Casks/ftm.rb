@@ -1,6 +1,6 @@
 cask "ftm" do
-  version "1.0.0"
-  sha256 "1c556106caf024a5bc20aa88a20c9f32fe98560312f47d8be51ed626fed948ae"
+  version "1.1.0"
+  sha256 "d29817de4585122353617948d5332de0a3155b48e73ee750ed79af97885610eb"
 
   url "https://github.com/sthbryan/ftm/releases/download/v#{version}/ftm-desktop-macos.app.zip"
   name "Foundry Tunnel Manager"
