@@ -10,23 +10,23 @@ class FtmCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sthbryan/ftm/releases/download/v1.0.0/ftm-macos-arm64"
-      sha256 "3bbcd3648862bbbe080e6edaf14c56978615f13460337815025fbc02b090a3f6"
+      url "https://github.com/sthbryan/ftm/releases/download/v1.1.0/ftm-macos-arm64"
+      sha256 "94df8d385125add78ab57da943735a8999435f8d1f3f0e00d3ab16ead119072b"
     end
     on_intel do
-      url "https://github.com/sthbryan/ftm/releases/download/v1.0.0/ftm-macos-x64"
-      sha256 "f57a0e4fa5d25ad5a7358810d67dfc0adb828fb68fe6daba45087cdb3ffbb002"
+      url "https://github.com/sthbryan/ftm/releases/download/v1.1.0/ftm-macos-x64"
+      sha256 "2d0df3cda6e4dfd24d013a6e1ae9a83df57f1d98f7cc5eebb6fb0f2079632c8e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sthbryan/ftm/releases/download/v1.0.0/ftm-linux-arm64"
-      sha256 "ce6db467d489e63a220d0977945865ef18fc1f300e4e2d0d78e20a37b8d74c33"
+      url "https://github.com/sthbryan/ftm/releases/download/v1.1.0/ftm-linux-arm64"
+      sha256 "284d827bd193c5c07ef9af844be276924de55f04c55c95890d434acc6d1250dd"
     end
     on_intel do
-      url "https://github.com/sthbryan/ftm/releases/download/v1.0.0/ftm-linux-x64"
-      sha256 "046ace4df09963dde686f638efb47acc01cb7bb435802a95bd11184622510352"
+      url "https://github.com/sthbryan/ftm/releases/download/v1.1.0/ftm-linux-x64"
+      sha256 "bed93c2f1236ebbc5fdd8c798513fa1eece3b02a586bb5a4f6c199ed436a3136"
     end
   end
 
