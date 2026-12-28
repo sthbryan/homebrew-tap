@@ -1,6 +1,6 @@
 cask "smithy-desktop" do
-  version "0.30.2"
-  sha256 "a4a37b23c7eeff8751fbe8b79448ab6cd1d5c82cb610a1c4a54bae9cb0476f66"
+  version "0.32.0"
+  sha256 "8a0dff1454f88b1950d62fe3eedad80fdda985c5a8a4f504fe813c41a905df60"
 
   url "https://github.com/Zovaris/smithy/releases/download/v#{version}/smithy-desktop-darwin-aarch64.dmg"
   name "smithy"
