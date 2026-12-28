@@ -2,10 +2,10 @@ cask "gigi" do
   version "1.0.0"
   sha256 "13bfa8f485d077c0b431f96b7820424239f311018750961756c07f36b49ea513"
 
-  url "https://github.com/Zovaris/GiGi/releases/download/v#{version}/GiGi-#{version}-macos-arm64.zip"
+  url "https://github.com/sthbryan/GiGi/releases/download/v#{version}/GiGi-#{version}-macos-arm64.zip"
   name "GiGi"
   desc "Keep the display awake with scheduled cursor movements"
-  homepage "https://github.com/Zovaris/GiGi"
+  homepage "https://github.com/sthbryan/GiGi"
 
   livecheck do
     url :url

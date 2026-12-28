@@ -33,15 +33,15 @@ brew install sthbryan/tap/fizza          # a CLI
 | [`asterism`](https://github.com/sthbryan/Asterism) | Cask (desktop app) | macOS arm64 | 1.2.0 | `brew install --cask sthbryan/tap/asterism` |
 | [`curie`](https://github.com/sthbryan/curie) | Cask (desktop app) | macOS arm64 | 0.8.0 | `brew install --cask sthbryan/tap/curie` |
 | [`ftm`](https://github.com/sthbryan/ftm) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/ftm` |
-| [`gigi`](https://github.com/Zovaris/GiGi) | Cask (desktop app + CLI) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/gigi` |
-| [`lena`](https://github.com/Zovaris/lena) | Cask (desktop app) | macOS (universal) | 0.3.0 | `brew install --cask sthbryan/tap/lena` |
-| [`pulso`](https://github.com/Zovaris/Pulso) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/pulso` |
-| [`smithy-desktop`](https://github.com/Zovaris/smithy) | Cask (desktop app) | macOS arm64 | 0.32.0 | `brew install --cask sthbryan/tap/smithy-desktop` |
+| [`gigi`](https://github.com/sthbryan/GiGi) | Cask (desktop app + CLI) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/gigi` |
+| [`lena`](https://github.com/sthbryan/lena) | Cask (desktop app) | macOS (universal) | 0.3.0 | `brew install --cask sthbryan/tap/lena` |
+| [`pulso`](https://github.com/sthbryan/Pulso) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/pulso` |
+| [`smithy-desktop`](https://github.com/sthbryan/smithy) | Cask (desktop app) | macOS arm64 | 0.32.0 | `brew install --cask sthbryan/tap/smithy-desktop` |
 | [`fizza`](https://github.com/sthbryan/fizza) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 1.1.0 | `brew install sthbryan/tap/fizza` |
 | [`ftm-cli`](https://github.com/sthbryan/ftm) | Formula (CLI + local web) | macOS, Linux (arm64 + amd64) | 1.0.0 | `brew install sthbryan/tap/ftm-cli` |
-| [`rella`](https://github.com/Zovaris/rella) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.5.0 | `brew install sthbryan/tap/rella` |
-| [`smithy-cli`](https://github.com/Zovaris/smithy) | Formula (CLI, `smithy` and `smt`) | macOS, Linux (arm64 + amd64) | 0.32.0 | `brew install sthbryan/tap/smithy-cli` |
-| [`vistan`](https://github.com/Zovaris/Vistan) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.1.2 | `brew install sthbryan/tap/vistan` |
+| [`rella`](https://github.com/sthbryan/rella) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.5.0 | `brew install sthbryan/tap/rella` |
+| [`smithy-cli`](https://github.com/sthbryan/smithy) | Formula (CLI, `smithy` and `smt`) | macOS, Linux (arm64 + amd64) | 0.32.0 | `brew install sthbryan/tap/smithy-cli` |
+| [`vistan`](https://github.com/sthbryan/Vistan) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.1.2 | `brew install sthbryan/tap/vistan` |
 | [`yir`](https://github.com/sthbryan/year-in-review) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.7.1 | `brew install sthbryan/tap/yir` |
 
 Five details worth knowing:
@@ -128,7 +128,7 @@ app's state when its bundle id changes.
 | [curie](https://github.com/sthbryan/curie) | ![curie](https://img.shields.io/github/v/release/sthbryan/curie?label=%20&color=blue) |
 | [fizza](https://github.com/sthbryan/fizza) | ![fizza](https://img.shields.io/github/v/release/sthbryan/fizza?label=%20&color=blue) |
 | [Foundry Tunnel Manager](https://github.com/sthbryan/ftm) | ![ftm](https://img.shields.io/github/v/release/sthbryan/ftm?label=%20&color=blue) |
-| [GiGi](https://github.com/Zovaris/GiGi) | ![GiGi](https://img.shields.io/github/v/release/Zovaris/GiGi?label=%20&color=blue) |
-| [Pulso](https://github.com/Zovaris/Pulso) | ![Pulso](https://img.shields.io/github/v/release/Zovaris/Pulso?label=%20&color=blue) |
-| [Vistan](https://github.com/Zovaris/Vistan) | ![Vistan](https://img.shields.io/github/v/release/Zovaris/Vistan?label=%20&color=blue) |
+| [GiGi](https://github.com/sthbryan/GiGi) | ![GiGi](https://img.shields.io/github/v/release/sthbryan/GiGi?label=%20&color=blue) |
+| [Pulso](https://github.com/sthbryan/Pulso) | ![Pulso](https://img.shields.io/github/v/release/sthbryan/Pulso?label=%20&color=blue) |
+| [Vistan](https://github.com/sthbryan/Vistan) | ![Vistan](https://img.shields.io/github/v/release/sthbryan/Vistan?label=%20&color=blue) |
 | [year-in-review](https://github.com/sthbryan/year-in-review) | ![year-in-review](https://img.shields.io/github/v/release/sthbryan/year-in-review?label=%20&color=blue) |

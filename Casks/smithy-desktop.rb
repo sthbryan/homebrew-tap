@@ -2,10 +2,10 @@ cask "smithy-desktop" do
   version "0.32.0"
   sha256 "8a0dff1454f88b1950d62fe3eedad80fdda985c5a8a4f504fe813c41a905df60"
 
-  url "https://github.com/Zovaris/smithy/releases/download/v#{version}/smithy-desktop-darwin-aarch64.dmg"
+  url "https://github.com/sthbryan/smithy/releases/download/v#{version}/smithy-desktop-darwin-aarch64.dmg"
   name "smithy"
   desc "Desktop window for smithy sessions, inbox and servers"
-  homepage "https://github.com/Zovaris/smithy"
+  homepage "https://github.com/sthbryan/smithy"
 
   livecheck do
     url :url
