@@ -10,25 +10,23 @@ class SmithyCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-darwin-arm64.tar.gz"
-      sha256 "65ec3c72dcd361ce73151fff0c2a1860f0b068d2b8fdd9315bed726282d4ca2a"
+      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-darwin-arm64.tar.gz"
+      sha256 "e85f70996140785fac41a7f928270b79a519a72a749c07c6ebdd259dd3ee3bb1"
     end
     on_intel do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-darwin-amd64.tar.gz"
-      sha256 "dee058209f038d18e104c625d99c25657b7c0f931ba5ac0f33fc335005e33850"
+      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-darwin-amd64.tar.gz"
+      sha256 "cc5503fe1083c4fd8da715cb180e397c8442ff1f67b27fd21a85dd37e363e602"
     end
-    # The bundled rg of v0.30.2 links Homebrew's libpcre2-8; drop this once a release ships ripgrep 16.
-    depends_on "pcre2"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-linux-arm64.tar.gz"
-      sha256 "52229d306e2458683ddf913b3c89338a221e3ce9f73e26546a1333459dc026f1"
+      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-linux-arm64.tar.gz"
+      sha256 "7af4af054497a66d00383dca387f804241e06c2eb3b5ef628533438aeff74fe9"
     end
     on_intel do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.30.2/smithy-linux-amd64.tar.gz"
-      sha256 "f5467cbe09a523114c63fb1fd17838b8e1d57582beadd8c5ed0c9733b3d47fd1"
+      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-linux-amd64.tar.gz"
+      sha256 "25c18923b8979767c06925df0cb0713b5c51564bc85698e5179a47341371a654"
     end
   end
 
