@@ -1,6 +1,6 @@
 class SmithyCli < Formula
   desc "Coding-agent workbench: plan, build and ship changes with any harness"
-  homepage "https://github.com/Zovaris/smithy"
+  homepage "https://github.com/sthbryan/smithy"
   license "Apache-2.0"
 
   livecheck do
@@ -10,22 +10,22 @@ class SmithyCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-darwin-arm64.tar.gz"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-darwin-arm64.tar.gz"
       sha256 "e85f70996140785fac41a7f928270b79a519a72a749c07c6ebdd259dd3ee3bb1"
     end
     on_intel do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-darwin-amd64.tar.gz"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-darwin-amd64.tar.gz"
       sha256 "cc5503fe1083c4fd8da715cb180e397c8442ff1f67b27fd21a85dd37e363e602"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-linux-arm64.tar.gz"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-linux-arm64.tar.gz"
       sha256 "7af4af054497a66d00383dca387f804241e06c2eb3b5ef628533438aeff74fe9"
     end
     on_intel do
-      url "https://github.com/Zovaris/smithy/releases/download/v0.32.0/smithy-linux-amd64.tar.gz"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-linux-amd64.tar.gz"
       sha256 "25c18923b8979767c06925df0cb0713b5c51564bc85698e5179a47341371a654"
     end
   end

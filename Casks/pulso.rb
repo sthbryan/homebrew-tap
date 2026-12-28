@@ -2,10 +2,10 @@ cask "pulso" do
   version "1.0.0"
   sha256 "af46e4ed3ec24cb000746390c7f773ff0d8466286af4c92cb254553bb32aa380"
 
-  url "https://github.com/Zovaris/Pulso/releases/download/v#{version}/Pulso_#{version}_aarch64.dmg"
+  url "https://github.com/sthbryan/Pulso/releases/download/v#{version}/Pulso_#{version}_aarch64.dmg"
   name "Pulso"
   desc "Project commands, from the menu bar"
-  homepage "https://github.com/Zovaris/Pulso"
+  homepage "https://github.com/sthbryan/Pulso"
 
   livecheck do
     url :url

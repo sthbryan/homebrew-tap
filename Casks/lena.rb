@@ -2,10 +2,10 @@ cask "lena" do
   version "0.3.0"
   sha256 "d57ac121d743cdbd2c545c276b7354ca099a20bf1b6e610bcf8068241ffe369b"
 
-  url "https://github.com/Zovaris/lena/releases/download/v#{version}/Lena-#{version}-macos-universal.zip"
+  url "https://github.com/sthbryan/lena/releases/download/v#{version}/Lena-#{version}-macos-universal.zip"
   name "Lena"
   desc "Terminal with tab groups, split panes and git, Docker and system panels"
-  homepage "https://github.com/Zovaris/lena"
+  homepage "https://github.com/sthbryan/lena"
 
   livecheck do
     url :url
