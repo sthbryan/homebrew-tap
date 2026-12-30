@@ -3,7 +3,7 @@ cask "smithy-desktop" do
   sha256 "8a0dff1454f88b1950d62fe3eedad80fdda985c5a8a4f504fe813c41a905df60"
 
   url "https://github.com/sthbryan/smithy/releases/download/v#{version}/smithy-desktop-darwin-aarch64.dmg"
-  name "smithy"
+  name "Smithy"
   desc "Desktop window for smithy sessions, inbox and servers"
   homepage "https://github.com/sthbryan/smithy"
 
@@ -16,15 +16,15 @@ cask "smithy-desktop" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
-  app "smithy.app"
+  app "Smithy.app"
   # The app carries the CLI of its own version. A dependency on smithy-cli would be refused: Homebrew
   # trusts only the package a person names. With smithy-cli installed, its command stays.
-  binary "#{appdir}/smithy.app/Contents/Resources/cli/smithy"
-  binary "#{appdir}/smithy.app/Contents/Resources/cli/smithy", target: "smt"
+  binary "#{appdir}/Smithy.app/Contents/Resources/cli/smithy"
+  binary "#{appdir}/Smithy.app/Contents/Resources/cli/smithy", target: "smt"
 
   # Not notarized: Homebrew quarantines every download, and Gatekeeper would refuse the app.
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/smithy.app"]
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Smithy.app"]
   end
 
   zap trash: [
