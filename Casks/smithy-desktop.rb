@@ -17,6 +17,10 @@ cask "smithy-desktop" do
   depends_on macos: :ventura
 
   app "smithy.app"
+  # The app carries the CLI of its own version. A dependency on smithy-cli would be refused: Homebrew
+  # trusts only the package a person names. With smithy-cli installed, its command stays.
+  binary "#{appdir}/smithy.app/Contents/Resources/cli/smithy"
+  binary "#{appdir}/smithy.app/Contents/Resources/cli/smithy", target: "smt"
 
   # Not notarized: Homebrew quarantines every download, and Gatekeeper would refuse the app.
   postflight_steps do
@@ -29,10 +33,4 @@ cask "smithy-desktop" do
     "~/Library/Preferences/com.justcallmebryan.smithy.plist",
     "~/Library/WebKit/com.justcallmebryan.smithy",
   ]
-
-  caveats <<~EOS
-    The app opens this machine's smithy daemon, so install the CLI too:
-      brew install sthbryan/tap/smithy-cli
-    It updates itself from the tray (Check for updates).
-  EOS
 end
