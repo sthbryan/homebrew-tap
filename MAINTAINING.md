@@ -198,8 +198,9 @@ The `bin.install "..." => "yir"` rename keeps the installed name stable.
 Each smithy release publishes `smithy-{darwin,linux}-{arm64,amd64}.tar.gz` with `checksums.txt`,
 and the desktop bundles with `desktop-checksums.txt`.
 
-1. Copy the four archive hashes from `checksums.txt` into `Formula/smithy-cli.rb` and bump the
-   version in every URL.
-2. Copy the `smithy-desktop-darwin-aarch64.dmg` hash from `desktop-checksums.txt` (releases before
-   v0.31: `shasum -a 256` the dmg) into `Casks/smithy-desktop.rb` and bump `version`.
-3. Commit and push this tap.
+`.github/workflows/smithy.yml` looks for a new release every hour, moves both files with
+`bin/bump-smithy.sh`, installs them on macOS and pushes. By hand: run the workflow, or the script
+and commit. It waits until the release has both checksum files, so the two never differ.
+
+The app carries the CLI of its version and the cask links it as `smithy` and `smt`, so
+`brew install --cask sthbryan/tap/smithy-desktop` is everything. Needs smithy v0.33 or later.

@@ -1,0 +1,69 @@
+name: smithy release
+
+# A new smithy release reaches the tap by itself: the CLI and the app, both or neither.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}
+
+permissions:
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      new: ${{ steps.bump.outputs.new }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - id: bump
+        run: |
+          bin/bump-smithy.sh
+          git diff --quiet || echo "new=1" >> "$GITHUB_OUTPUT"
+
+  bump:
+    needs: look
+    if: needs.look.outputs.new
+    runs-on: macos-26
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Set up Homebrew
+        id: brew
+        uses: Homebrew/actions/setup-homebrew@1f8e202ffddf94def7f42f6fa3a482e821489f9c # 2026.07.10.1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up git
+        uses: Homebrew/actions/git-user-config@1f8e202ffddf94def7f42f6fa3a482e821489f9c # 2026.07.10.1
+
+      - name: Bump
+        working-directory: ${{ steps.brew.outputs.repository-path }}
+        run: bin/bump-smithy.sh
+
+      # A push made with this token starts no other workflow, so the new files are tried here first.
+      - name: Install both and run the CLI
+        working-directory: ${{ steps.brew.outputs.repository-path }}
+        run: |
+          brew style Formula/smithy-cli.rb Casks/smithy-desktop.rb
+          brew install --cask sthbryan/tap/smithy-desktop
+          brew test sthbryan/tap/smithy-cli
+
+      - name: Commit
+        working-directory: ${{ steps.brew.outputs.repository-path }}
+        run: |
+          version=$(sed -n 's/^  version "\(.*\)"/\1/p' Casks/smithy-desktop.rb)
+          git commit -am "chore: bump smithy to ${version}"
+
+      - name: Push
+        uses: Homebrew/actions/git-try-push@1f8e202ffddf94def7f42f6fa3a482e821489f9c # 2026.07.10.1
+        with:
+          directory: ${{ steps.brew.outputs.repository-path }}
+          branch: main
