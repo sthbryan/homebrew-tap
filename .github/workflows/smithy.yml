@@ -53,8 +53,12 @@ jobs:
         working-directory: ${{ steps.brew.outputs.repository-path }}
         run: |
           brew style Formula/smithy-cli.rb Casks/smithy-desktop.rb
-          brew install --cask sthbryan/tap/smithy-desktop
+          brew install sthbryan/tap/smithy-cli
           brew test sthbryan/tap/smithy-cli
+          brew uninstall smithy-cli # the app links the same commands
+          brew install --cask sthbryan/tap/smithy-desktop
+          version=$(sed -n 's/^  version "\(.*\)"/\1/p' Casks/smithy-desktop.rb)
+          for c in smithy smt; do "$c" version | grep -F "$version"; done
 
       - name: Commit
         working-directory: ${{ steps.brew.outputs.repository-path }}

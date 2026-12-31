@@ -36,11 +36,11 @@ brew install sthbryan/tap/fizza          # a CLI
 | [`gigi`](https://github.com/sthbryan/GiGi) | Cask (desktop app + CLI) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/gigi` |
 | [`lena`](https://github.com/sthbryan/lena) | Cask (desktop app) | macOS (universal) | 0.3.0 | `brew install --cask sthbryan/tap/lena` |
 | [`pulso`](https://github.com/sthbryan/Pulso) | Cask (desktop app) | macOS arm64 | 1.0.0 | `brew install --cask sthbryan/tap/pulso` |
-| [`smithy-desktop`](https://github.com/sthbryan/smithy) | Cask (desktop app) | macOS arm64 | 0.32.0 | `brew install --cask sthbryan/tap/smithy-desktop` |
+| [`smithy-desktop`](https://github.com/sthbryan/smithy) | Cask (desktop app) | macOS arm64 | 0.33.0 | `brew install --cask sthbryan/tap/smithy-desktop` |
 | [`fizza`](https://github.com/sthbryan/fizza) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 1.1.0 | `brew install sthbryan/tap/fizza` |
 | [`ftm-cli`](https://github.com/sthbryan/ftm) | Formula (CLI + local web) | macOS, Linux (arm64 + amd64) | 1.1.0 | `brew install sthbryan/tap/ftm-cli` |
 | [`rella`](https://github.com/sthbryan/rella) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.5.0 | `brew install sthbryan/tap/rella` |
-| [`smithy-cli`](https://github.com/sthbryan/smithy) | Formula (CLI, `smithy` and `smt`) | macOS, Linux (arm64 + amd64) | 0.32.0 | `brew install sthbryan/tap/smithy-cli` |
+| [`smithy-cli`](https://github.com/sthbryan/smithy) | Formula (CLI, `smithy` and `smt`) | macOS, Linux (arm64 + amd64) | 0.33.0 | `brew install sthbryan/tap/smithy-cli` |
 | [`vistan`](https://github.com/sthbryan/Vistan) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.1.2 | `brew install sthbryan/tap/vistan` |
 | [`yir`](https://github.com/sthbryan/year-in-review) | Formula (CLI) | macOS, Linux (arm64 + amd64) | 0.7.1 | `brew install sthbryan/tap/yir` |
 
