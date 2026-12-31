@@ -10,23 +10,23 @@ class SmithyCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-darwin-arm64.tar.gz"
-      sha256 "e85f70996140785fac41a7f928270b79a519a72a749c07c6ebdd259dd3ee3bb1"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.33.0/smithy-darwin-arm64.tar.gz"
+      sha256 "af633eb6cd4ba47929f1891d996c568f589fc86f505dd3f5fafba3925dc6d220"
     end
     on_intel do
-      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-darwin-amd64.tar.gz"
-      sha256 "cc5503fe1083c4fd8da715cb180e397c8442ff1f67b27fd21a85dd37e363e602"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.33.0/smithy-darwin-amd64.tar.gz"
+      sha256 "6683c360bf76b7b7c76e97c2d23f1ce3bf286b842052e368a870fa8352acaf78"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-linux-arm64.tar.gz"
-      sha256 "7af4af054497a66d00383dca387f804241e06c2eb3b5ef628533438aeff74fe9"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.33.0/smithy-linux-arm64.tar.gz"
+      sha256 "eae96efde5f5697e74c64bc8a5148c464d5852f458b94074395d15b78227be93"
     end
     on_intel do
-      url "https://github.com/sthbryan/smithy/releases/download/v0.32.0/smithy-linux-amd64.tar.gz"
-      sha256 "25c18923b8979767c06925df0cb0713b5c51564bc85698e5179a47341371a654"
+      url "https://github.com/sthbryan/smithy/releases/download/v0.33.0/smithy-linux-amd64.tar.gz"
+      sha256 "9801e69d8e1f9348c534e1f70f02cfc5857832d55b01d498043321b6a6ca4b89"
     end
   end
 
